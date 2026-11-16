@@ -8,18 +8,36 @@
     gap: 16px;
 }
 .panel-flex {
-    /*background-color: blue;*/
+    /*
+    background-color: blue;
+    */
     display: flex;
     flex-wrap: wrap;
+    flex-grow: 3;
+    border-style: solid;
+     border-top: 10px solid blue;
+     /*
+     width: 100%;*/
 }
 .panel-flex h2 {
     color: blue;
 }
 .panel-grid {
-    /*background-color: green;*/
+    /*
+    background-color: green;
+    */
     display: grid;
-    
+    border-style: solid;
+     border-top: 10px solid green;
 }
 .panel-grid h2 {
     color: green;
+}
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.panel-grid img {
+    width: 100px;
+    height: 100px;
 }
