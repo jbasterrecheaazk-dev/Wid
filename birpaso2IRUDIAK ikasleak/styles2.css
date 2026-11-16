@@ -2,11 +2,24 @@
     margin: 5%;
     text-align: center;
 }
+.comparacion {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
 .panel-flex {
     /*background-color: blue;*/
     display: flex;
+    flex-wrap: wrap;
+}
+.panel-flex h2 {
+    color: blue;
 }
 .panel-grid {
     /*background-color: green;*/
     display: grid;
+    
+}
+.panel-grid h2 {
+    color: green;
 }
