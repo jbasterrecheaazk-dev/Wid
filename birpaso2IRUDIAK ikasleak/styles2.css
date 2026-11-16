@@ -1,0 +1,12 @@
+.cabecera {
+    margin: 5%;
+    text-align: center;
+}
+.panel-flex {
+    /*background-color: blue;*/
+    display: flex;
+}
+.panel-grid {
+    /*background-color: green;*/
+    display: grid;
+}
