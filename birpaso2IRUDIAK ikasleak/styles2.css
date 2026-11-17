@@ -6,18 +6,23 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
+    margin: auto;
+}
+.tarjeta {
+    border: 1px solid #ccc;
+    padding: 16px;
+    margin: 10px;
+    text-align: center;
 }
 .panel-flex {
     /*
     background-color: blue;
     */
     display: flex;
-    flex-wrap: wrap;
-    flex-grow: 3;
+    flex-flow: column wrap;
     border-style: solid;
-     border-top: 10px solid blue;
-     /*
-     width: 100%;*/
+    border-top: 10px solid blue;
+    /*width: 100%;*/
 }
 .panel-flex h2 {
     color: blue;
@@ -37,7 +42,8 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
 }
-.panel-grid img {
+img {
     width: 100px;
     height: 100px;
+    /*padding: 0px;*/
 }
