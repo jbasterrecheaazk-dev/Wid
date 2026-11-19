@@ -21,8 +21,10 @@
     display: flex;
     flex-flow: column wrap;
     border-style: solid;
-    border-top: 10px solid blue;
-    /*width: 100%;*/
+     border-top: 10px solid blue;
+     /*
+     width: 100%;
+     */
 }
 .panel-flex h2 {
     color: blue;
