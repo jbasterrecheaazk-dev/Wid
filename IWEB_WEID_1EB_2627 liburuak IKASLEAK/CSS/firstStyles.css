@@ -1,0 +1,19 @@
+img {
+    max-width: 400px;
+    max-height: 400px;
+    transition: transform 0.3s ease;
+}
+img:hover {
+    transform: scale(2);
+}
+main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    /*
+    width: 100px;
+    height: 100px;
+    */
+}

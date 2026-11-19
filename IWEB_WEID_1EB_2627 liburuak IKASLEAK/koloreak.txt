@@ -1,0 +1,27 @@
+THIRD PAGE	
+ Fondo oscuro pagina			#0b0f19
+ Fondo Barra lateral 			#111827
+ Letra Menu barra lateral		#94a3b8
+
+ Letra Menu barra lateral encima
+ Borde cards encima
+ Nombre autor
+ Form login palabra
+ Form input selected border		#00F0FF
+
+
+ Form Username Password			#131C2E
+ Form ENTER button encima		#00A8FF
+
+ Borde Menu barra lateral encima
+ Form ENTER button			#00a8ff
+
+ Borde cards				#1e293b
+
+ Letra texto titulo libro
+ Bestseller letra			#FFFFFF
+
+ Novelty fondo				#D4AF37
+ Novelty letra				#111111
+ Bestseller fondo			#E056FD
+

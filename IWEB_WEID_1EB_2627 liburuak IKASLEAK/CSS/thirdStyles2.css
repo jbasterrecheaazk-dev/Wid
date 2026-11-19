@@ -1,0 +1,94 @@
+body {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    font-size: 25px;
+    background-color: #0b0f19;
+}
+aside {
+    display: flex;
+    flex-direction: row;
+    background-color: #111827;
+    justify-content: space-between;
+}
+a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+a:hover {
+    color: #00F0FF;
+    border-bottom: 8px solid #00a8ff;
+}
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+form {
+    display: none;
+}
+form input {
+    border-radius: 5px;
+    background-color: #131C2E;
+}
+form input:hover {
+    
+    color: #00F0FF;
+    border: 1px solid #00a8ff;
+}
+form button:hover {
+    background-color: #00a8ff;
+}
+img {
+    width: 200px;
+    height: 200px;
+}
+main {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin-left: 0%;
+}
+@media (min-width: 600px) {
+body {
+    flex-direction: row;
+}
+main {
+    grid-template-columns: repeat(1, 1fr);
+}
+aside { 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 300px;
+}
+nav {
+    flex-direction: column;
+    justify-content: space-between;
+    /*gap: 16px;*/
+}
+a:hover {
+    color: #00F0FF;
+    border-left: 8px solid #00a8ff;
+    border-bottom: none;
+}
+form {
+    display: block;
+}
+}
+@media (min-width: 800px) {
+main {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+@media (min-width: 1000px) {
+body {
+    justify-content: space-between;
+}
+main {
+    grid-template-columns: repeat(3, 1fr);
+}
+}
