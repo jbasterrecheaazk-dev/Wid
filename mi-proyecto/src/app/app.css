@@ -1,0 +1,7 @@
+@reference "tailwindcss";
+/* 1. KUTXA NAGUSIA / CAJA PRINCIPAL */
+.layout-container { @apply min-h-screen flex flex-col p-6 bg-white; }
+/* 2. BURUKOA / TÍTULO */
+.main-header { @apply text-center pb-4 mb-6 border-b; }
+/* 3. TXARTELA / CARD */
+.card { @apply border border-gray-300 rounded-xl p-4; }
