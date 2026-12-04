@@ -4,12 +4,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tarjeta de auriculares</title>
- 
+  <!-- Conecto el CSS que generará Tailwind -->
+
   <!-- Conecto mi JavaScript; defer espera al HTML -->
-  <script src="https://cdn.tailwindcss.com" defer></script>
+  <script src="https://cdn.tailwindcss.com">
+    // Empiezo con una unidad seleccionada
+let cantidad = 1;
+
+// Busco los elementos del HTML que voy a utilizar
+const textoCantidad = document.getElementById("cantidad");
+const botonSumar = document.getElementById("sumar");
+const botonRestar = document.getElementById("restar");
+const botonComprar = document.getElementById("comprar");
+const mensaje = document.getElementById("mensaje");
+
+botonSumar.addEventListener("click", function() {
+  cantidad++;
+  textoCantidad.textContent = cantidad;
+});
+  </script>
 </head>
-<body class="bg-gray-200">
-  <!-- Aquí construiré mi tarjeta -->
-  <h1 class="font-bold text-center bg-black text-xl m-5" >Mi primera tarjeta con Tailwind</h1>
+<body class="bg-slate-100 min-h-screen">
+  <!-- Centro el contenido y dejo espacio alrededor -->
+  <main class="max-w-md mx-auto p-6">
+    <h1 class="text-2xl font-bold text-center">
+      Mi primera tarjeta
+    </h1>
+    <article class="mt-6 bg-white rounded-xl shadow-lg p-6">
+      <img
+  src="ImagenAuriculares.jpg" alt="Auriculares inalámbricos" class="w-full h-64 object-contain rounded-lg">
+  <h2 class="text-xl font-bold">
+    Auriculares inalámbricos
+  </h2>
+  <p class="mt-2 text-gray-600">
+  Auriculares Bluetooth con estuche de carga.
+</p>
+<!-- Muestro el precio -->
+<p class="mt-4 text-2xl font-bold text-blue-700">
+  39 €
+</p>
+<div class="flex items-center gap-4 mt-5">
+  <button id="restar"
+    class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-lg">
+    −
+  </button>
+  <span id="cantidad" class="font-bold">1</span>
+  <button id="sumar"
+    class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-lg">
+    +
+  </button>
+</div>
+<button id="comprar"
+  class="mt-5 w-full bg-blue-700 hover:bg-blue-900
+         text-white font-bold py-3 rounded-lg">
+  Añadir al carrito
+</button>
+<!-- Reservo este lugar para el mensaje -->
+<p id="mensaje" class="mt-3 text-green-700"></p>
+</article>
+  </main>
 </body>
+
+<!--body class="bg-gray-200">
+  <Aquí construiré mi tarjeta>
+  <h1 class="font-bold text-center bg-white text-xl m-5" >Mi primera tarjeta con Tailwind</h1>
+</body-->
 </html>
